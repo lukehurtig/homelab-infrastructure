@@ -1,0 +1,35 @@
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.crt
+*secret*
+*token*
+
+# Traefik: auth hashes and certificates
+**/middlewares.yml
+**/acme.json
+**/certs/
+
+# App data and runtime state (never commit these)
+**/data/
+**/logs/
+*.log
+*.db
+*.sqlite
+settings.json
+
+# Backups and archives
+*.bak
+*.tar
+*.tar.gz
+*.zip
+
+# OS and editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
